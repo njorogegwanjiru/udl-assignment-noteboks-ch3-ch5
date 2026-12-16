@@ -1,6 +1,6 @@
 # Understanding Deep Learning - Notebooks for Chapters 3 to 5
 
-Completed coding notebooks from [Understanding Deep Learning](https://udlbook.github.io/udlbook/) by Simon J.D. Prince.
+Completed coding notebooks from [UDL](https://udlbook.github.io/udlbook/) by Simon J.D. Prince.
 
 ## Chapter 3 - Shallow neural networks
 - 3.1 Shallow networks I
